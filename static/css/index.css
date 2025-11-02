@@ -1,0 +1,215 @@
+@font-face {
+    font-family: 'Movement';
+    src: url('https://static.dan.tatar/Movement.ttf') format('truetype');
+}
+
+body,
+html {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #040406;
+    /* Old browsers */
+    background: -moz-linear-gradient(top, #040406 0%, #080809 100%);
+    /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #040406), color-stop(100%, #080809));
+    /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #040406 0%, #080809 100%);
+    /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #040406 0%, #080809 100%);
+    /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #040406 0%, #080809 100%);
+    /* IE10+ */
+    background: linear-gradient(to bottom, #040406 0%, #080809 100%);
+    background-attachment: fixed;
+    color: #f4f4f4;
+}
+
+.top-30 {
+    margin-top: 30px;
+}
+
+.main {
+    padding: 30px 0;
+}
+
+hr {
+    width: 70%;
+    margin: 30px auto;
+    border: 1px solid darkblue;
+    color: black;
+    border-radius: 1px;
+    box-shadow: 0 0 1px blue;
+    padding: 0;
+    animation: glow 3s cubic-bezier(0,1.48,1,-0.57) infinite;
+}
+
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 2px #4d4dff;
+    }
+
+    50% {
+        box-shadow: 0 0 8px #4d4dff;
+    }
+
+    100% {
+        box-shadow: 0 0 2px #4d4dff;
+    }
+}
+
+.hikka_label {
+    display: inline-block;
+    background: white;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-family: "Movement";
+    color: black;
+    font-size: 30px;
+    line-height: 30px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.label_inner {
+    display: flex;
+}
+
+.moon {
+    height: 30px;
+}
+
+.card {
+    --base-bg: rgba(0, 0, 0, .4);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px 8px;
+    backdrop-filter: blur(5px);
+}
+
+.list-group {
+    --bs-list-group-bg: rgba(0, 0, 0, .1);
+    --bs-list-group-color: #fff;
+    --bs-list-group-border-color: rgba(200, 200, 255, .2);
+    backdrop-filter: blur(5px);
+}
+
+.card#docker {
+    background: linear-gradient(-45deg, var(--base-bg) 0%, var(--base-bg) 60%, #000011 100%);
+    box-shadow: 0 0 2px rgba(0, 0, 50, .5);
+}
+
+.card#linux {
+    background: linear-gradient(-45deg, var(--base-bg) 0%, var(--base-bg) 60%, #111111 100%);
+    box-shadow: 0 0 2px rgba(50, 50, 50, .5);
+}
+
+.card#lavhost {
+    background: linear-gradient(-45deg, var(--base-bg) 0%, var(--base-bg) 60%, #111100 100%);
+    box-shadow: 0 0 2px rgba(50, 50, 0, .5);
+}
+
+.card#termux {
+    background: linear-gradient(-45deg, var(--base-bg) 0%, var(--base-bg) 60%, #001100 100%);
+    box-shadow: 0 0 2px rgba(0, 50, 0, .5);
+}
+
+.card .image {
+    height: 50px;
+    width: auto;
+}
+
+.card pre {
+    font-size: 13px;
+    margin-top: 10px;
+    text-align: center;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 3px;
+    transition: border-color 0.2s ease;
+    border: 1px solid transparent;
+    margin-bottom: 0;
+}
+
+.card pre:hover {
+    border-color: #4d4dff;
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-vertical {
+    flex-direction: row;
+    align-items: center;
+}
+
+.label {
+    padding: 3px 7px;
+    border-radius: 5px;
+    background: #c53178;
+    color: white;
+    font-family: monospace;
+}
+
+.cmd-label {
+    background: #030e24;
+    font-family: monospace;
+    padding: 3px 7px;
+    border-radius: 5px;
+    margin: 0 5px;
+}
+
+.channel-label {
+    background: #0e0e0e;
+    font-family: monospace;
+    padding: 3px 7px;
+    border-radius: 5px;
+    margin: 0 5px;
+    text-decoration: none;
+    color: #6b6bff;
+}
+
+.inner_block {
+    background: rgba(0, 0, 0, .4);
+    border-radius: 10px;
+    padding: 20px;
+    backdrop-filter: blur(5px);
+}
+
+.channel-pad {
+    padding: 10px;
+}
+
+.language {
+    padding: 5px 15px;
+    margin-bottom: 5px;
+    color: #f2f2f2;
+    font-size: 24px;
+    display: inline-block;
+    font-family: 'Hubballi', 'Comfortaa', 'Roboto', 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    line-height: 35px;
+}
+
+.language img {
+    height: 35px;
+    width: 35px;
+    margin-right: 10px;
+}
+
+@media screen and (max-width: 736px) {
+    hr {
+        width: 90%;
+    }
+
+}
+
+
